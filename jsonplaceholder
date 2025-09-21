@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Stainless Steel Bottle",
+    "capacity_ml": 750,
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "brand": "AquaPure",
+    "price_usd": 18.99,
+    "in_stock": true
+  },
+  {
+    "id": 2,
+    "name": "HydroMax Sports Bottle",
+    "capacity_ml": 1000,
+    "material": "Plastic (BPA-free)",
+    "color": "Blue",
+    "brand": "HydroMax",
+    "price_usd": 12.50,
+    "in_stock": true
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Glass Bottle",
+    "capacity_ml": 600,
+    "material": "Glass",
+    "color": "Transparent with Green Cap",
+    "brand": "EcoSip",
+    "price_usd": 15.75,
+    "in_stock": false
+  },
+  {
+    "id": 4,
+    "name": "ThermoGuard Insulated Bottle",
+    "capacity_ml": 1200,
+    "material": "Double-Wall Stainless Steel",
+    "color": "Black",
+    "brand": "ThermoGuard",
+    "price_usd": 24.99,
+    "in_stock": true
+  },
+  {
+    "id": 5,
+    "name": "FlexiCarry Collapsible Bottle",
+    "capacity_ml": 500,
+    "material": "Silicone",
+    "color": "Orange",
+    "brand": "FlexiCarry",
+    "price_usd": 9.99,
+    "in_stock": true
+  },
+  {
+    "id": 6,
+    "name": "ChillMate Thermal Flask",
+    "capacity_ml": 800,
+    "material": "Stainless Steel",
+    "color": "Red",
+    "brand": "ChillMate",
+    "price_usd": 19.49,
+    "in_stock": true
+  },
+  {
+    "id": 7,
+    "name": "CrystalClear Glass Bottle",
+    "capacity_ml": 700,
+    "material": "Glass",
+    "color": "Transparent with Blue Sleeve",
+    "brand": "CrystalClear",
+    "price_usd": 14.20,
+    "in_stock": true
+  },
+  {
+    "id": 8,
+    "name": "Sportify Squeeze Bottle",
+    "capacity_ml": 900,
+    "material": "Plastic (BPA-free)",
+    "color": "Green",
+    "brand": "Sportify",
+    "price_usd": 11.50,
+    "in_stock": false
+  },
+  {
+    "id": 9,
+    "name": "HydraFlex Travel Bottle",
+    "capacity_ml": 650,
+    "material": "Silicone",
+    "color": "Purple",
+    "brand": "HydraFlex",
+    "price_usd": 10.99,
+    "in_stock": true
+  },
+  {
+    "id": 10,
+    "name": "IceGuard Ultra Flask",
+    "capacity_ml": 1500,
+    "material": "Insulated Stainless Steel",
+    "color": "Matte Grey",
+    "brand": "IceGuard",
+    "price_usd": 29.95,
+    "in_stock": true
+  }
+]
